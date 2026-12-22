@@ -24,11 +24,13 @@ git submodule add https://github.com/x8hq/ios-app-kit Kit
 sh Kit/build.sh
 ```
 
-To take a newer kit into an app:
+The app's `.github/workflows/build.yml` calls the workflow of this repo at the same commit as the submodule.
+
+To take a newer kit into an app, move the submodule, then put the printed commit after the `@` in `build.yml`:
 
 ```
 git submodule update --remote Kit
-git commit -am "build(kit): update the kit"
+git -C Kit rev-parse HEAD
 ```
 
 ## License
