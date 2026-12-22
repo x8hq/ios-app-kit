@@ -7,7 +7,7 @@ on:
       runner:
         description: macOS runner label
         type: string
-        default: macos-26-intel
+        default: macos-26
 
 permissions:
   contents: read
