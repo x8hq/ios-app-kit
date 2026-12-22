@@ -7,7 +7,7 @@ on:
       runner:
         description: macOS runner label
         type: string
-        default: macos-26
+        default: xcode-27
 
 permissions:
   contents: read
@@ -20,6 +20,9 @@ jobs:
         uses: actions/checkout@v6
         with:
           submodules: true
+
+      - name: Use the newest Xcode that is not a beta
+        run: sh Kit/scripts/select_xcode.sh
 
       - name: Build
         run: sh Kit/build.sh

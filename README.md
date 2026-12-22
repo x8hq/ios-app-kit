@@ -12,7 +12,7 @@ Used by [ios-gocryptfs-vault](https://github.com/x8hq/ios-gocryptfs-vault) and
 | `Sources/` | colours, fonts and the spinner; compiled into each app |
 | `Fonts/` | Space Mono and Font Awesome, with their license |
 | `build.sh` | builds an unsigned `.ipa` without an Xcode project |
-| `scripts/` | deletes old `.ipa` files after a build |
+| `scripts/` | selects the newest Xcode on GitHub, deletes old `.ipa` files |
 | `.github/workflows/build.yml` | the build workflow the apps call |
 
 ## Use in an app
