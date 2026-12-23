@@ -16,18 +16,18 @@ jobs:
   ipa:
     runs-on: ${{ inputs.runner }}
     steps:
-      - name: Checkout
+      - name: checkout
         uses: actions/checkout@v6
         with:
           submodules: true
 
-      - name: Use the newest Xcode that is not a beta
+      - name: select xcode
         run: sh Kit/scripts/select_xcode.sh
 
-      - name: Build
+      - name: build
         run: sh Kit/build.sh
 
-      - name: Upload the ipa
+      - name: upload ipa
         uses: actions/upload-artifact@v4
         with:
           name: ${{ github.event.repository.name }}-ipa
@@ -42,12 +42,12 @@ jobs:
       actions: write
       contents: read
     steps:
-      - name: Checkout
+      - name: checkout
         uses: actions/checkout@v6
         with:
           submodules: true
 
-      - name: Delete old ipa files
+      - name: delete old ipas
         env:
           GH_TOKEN: ${{ github.token }}
           NAME: ${{ github.event.repository.name }}-ipa
