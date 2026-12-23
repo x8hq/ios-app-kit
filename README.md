@@ -1,6 +1,6 @@
 # ios-app-kit
 
-Shared theme, fonts and build script for the x8hq iOS apps.
+Shared theme, UI parts, fonts and build script for the x8hq iOS apps.
 
 Used by [ios-gocryptfs-vault](https://github.com/x8hq/ios-gocryptfs-vault) and
 [ios-live-photo-maker](https://github.com/x8hq/ios-live-photo-maker), as the git submodule `Kit`.
@@ -9,7 +9,7 @@ Used by [ios-gocryptfs-vault](https://github.com/x8hq/ios-gocryptfs-vault) and
 
 | Path | What it is |
 |---|---|
-| `Sources/` | colours, fonts and the spinner; compiled into each app |
+| `Sources/` | colours, fonts, spinner and the shared UI parts (buttons, fields, rows, messages); compiled into each app |
 | `Fonts/` | Space Mono and Font Awesome, with their license |
 | `build.sh` | builds an unsigned `.ipa` without an Xcode project |
 | `scripts/` | selects the newest Xcode on GitHub, deletes old `.ipa` files |

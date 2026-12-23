@@ -8,5 +8,6 @@ struct spinner_view: View {
             .rotationEffect(.degrees(turning ? 360 : 0))
             .animation(.linear(duration: 1).repeatForever(autoreverses: false), value: turning)
             .onAppear { turning = true }
+            .accessibilityHidden(true)
     }
 }
